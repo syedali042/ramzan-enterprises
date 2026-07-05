@@ -1,0 +1,12 @@
+{
+  "name": "ramzan-enterprises-printer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "print": "node print.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "usb": "^2.18.0"
+  }
+}
